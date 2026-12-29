@@ -79,3 +79,24 @@ This laboratory demonstrates thread creation, multithreading, thread coordinatio
    Not truly at the exact same instant. A single-core CPU executes one thread at a time and rapidly switches between them (context switching), creating the illusion of simultaneous execution (concurrency rather than true parallelism).
 8. **How does the operating system manage kernel-level threads?**
    The OS kernel maintains thread control blocks (TCBs) for each thread, tracks their states (ready, running, blocked/waiting), schedules them across CPU cores using scheduling algorithms, and handles context switching and synchronization primitives.
+
+---
+
+## Execution Screenshots
+
+### Task 1: Single Thread
+<img width="272" height="160" alt="Screenshot 2026-12-29 180101" src="https://github.com/user-attachments/assets/fb86c24d-d1d6-4179-bd14-8a63a55904a5" />
+
+### Task 2: Multiple Threads
+<img width="258" height="260" alt="Screenshot 2026-12-29 180442" src="https://github.com/user-attachments/assets/e114839b-4e9d-4fa6-8136-638391866d99" />
+
+### Task 3: Thread Synchronization using join()
+<img width="260" height="116" alt="Screenshot 2026-12-29 180539" src="https://github.com/user-attachments/assets/81db2005-cfee-4c02-b6d8-1ed0ffa96191" />
+
+### Task 4: Shared Resource Management using Lock()
+<img width="242" height="56" alt="Screenshot 2026-12-29 180642" src="https://github.com/user-attachments/assets/d905895c-dd3e-4df0-9fd3-5f5660f16185" />
+
+
+
+
+
